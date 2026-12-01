@@ -28,4 +28,4 @@ The scratchpad is where Autotab stores all the data context from the steps in a 
 
 Once data is added to the scratchpad, you can teach Autotab to use that data as context: to paste it into a form, use it to reason about what to do next or take actions based on the data (e.g. click the search result that best matches the name we found on the other page).
 
-[Learn more](scratchpad.md)
+[Learn more](/manual/scratchpad)
